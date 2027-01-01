@@ -48,7 +48,7 @@
 | Block | Native source | Input → output | Boundary |
 |---|---|---|---|
 | Course steps | [`.github/steps/`](.github/steps/), [`.github/workflows/`](.github/workflows/) | Exercise events → next step | Course scaffolding only |
-| Early local experiments | Other root files | — | Unmaintained |
+| Early local experiments | `LOCAL_FOLDER_automation_files_OOdrive/` | — | Unmaintained. Its Word files, `output.md` and `Requirements_index.*` are generic twins: same structure, synthetic words |
 
 ## 4. Where skills-introduction-to-github sits in the federation
 
